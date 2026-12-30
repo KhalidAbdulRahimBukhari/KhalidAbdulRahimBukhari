@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Khalid Abdul Rahim</h1>
 <h3 align="center">Software Developer</h3>
 
-- 💻 I build APIs with **ASP.NET Core** and **Spring Boot**.
+- 💻 I build APIs with **ASP.NET Core**.
 
 - 🎓 I study **Computational Modeling and Simulation** at **TU Dresden**.
 
 - 🌉 I use **Python** to analyze bridge sensor data.
 
-- 💬 Ask me about **C#, Java and PostgreSQL**.
+- 💬 Ask me about **C++, SQL, Data Structures**.
 
 ### Connect with me
 
