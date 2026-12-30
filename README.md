@@ -1,27 +1,18 @@
-# Khalid Abdul Rahim
+<h1 align="center">Hi 👋, I'm Khalid Abdul Rahim</h1>
+<h3 align="center">Software Developer</h3>
 
-I build backend services in C# and Java. For Fawasel, a retail store, I built a point-of-sale system that keeps sales, payments and stock levels in sync.
+- 💻 I build APIs with **ASP.NET Core** and **Spring Boot**.
 
-My background is in civil engineering. I’m now studying Computational Modeling and Simulation (M.Sc.) at TU Dresden, where I also work as a student assistant. I use Python to find missing and unreliable readings in bridge sensor data.
+- 🎓 I study **Computational Modeling and Simulation** at **TU Dresden**.
 
-## Selected projects
+- 🌉 I use **Python** to analyze bridge sensor data.
 
-### [Fawasel · Point of sale and inventory](https://github.com/KhalidAbdulRahimBukhari/Point-Of-Sale-and-Inventory)
+- 💬 Ask me about **C#, Java and PostgreSQL**.
 
-**ASP.NET Core · Entity Framework Core · PostgreSQL · React · TypeScript**
+### Connect with me
 
-The checkout API recalculates the total from stored prices and saves the sale, payment and stock changes in one database transaction. [Follow a sale through the API](https://github.com/KhalidAbdulRahimBukhari/Point-Of-Sale-and-Inventory/blob/main/POSsystem.Api/Controllers/SalesController.cs).
+<a href="https://www.linkedin.com/in/khalid-abdul-rahim-451943254/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="36" /></a>
 
-### [Trade processing dashboard](https://github.com/KhalidAbdulRahimBukhari/Trades)
+### Languages and Tools
 
-**Java 17 · Spring Boot · Spring Data JPA · PostgreSQL · React**
-
-The dashboard shows settlement immediately and restores the previous status if the server rejects the update. [See the React logic](https://github.com/KhalidAbdulRahimBukhari/Trades/blob/master/frontend/src/hooks/useTrades.js) or [read the Spring service](https://github.com/KhalidAbdulRahimBukhari/Trades/blob/master/backend/src/main/java/com/trade/system/service/TradeService.java).
-
-### [Bank management desktop app](https://github.com/KhalidAbdulRahimBukhari/Bank_System)
-
-**C# · Windows Forms · ADO.NET · SQL Server**
-
-The app handles deposits, withdrawals and transfers. Follow a transfer from the [desktop form](https://github.com/KhalidAbdulRahimBukhari/Bank_System/blob/master/Bank_System_Project/Transactions/frmTransfer.cs) to the [data access code](https://github.com/KhalidAbdulRahimBukhari/Bank_System/blob/master/Bank_System_Project/Bank_Data_Layer/Data_Transaction.cs).
-
-Dresden, Germany · [LinkedIn](https://www.linkedin.com/in/khalid-abdul-rahim-451943254/)
+<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,py,cpp,js,ts,react,postgres,git" alt="C#, .NET, Java, Spring, Python, C++, JavaScript, TypeScript, React, PostgreSQL and Git" width="490" />
